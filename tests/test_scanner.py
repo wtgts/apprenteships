@@ -658,7 +658,7 @@ def test_push_codes_are_read_from_the_secret():
     raw = f"{_push_code()}\n\n  {_push_code('https://fcm.googleapis.com/x', 'mailto:me@example.com')}\nSWAPP1.@@@ nonsense"
     codes = parse_push_codes(raw)
     assert [c["sub"]["endpoint"] for c in codes] == ["https://web.push.apple.com/QAbc123", "https://fcm.googleapis.com/x"]
-    assert codes[0]["contact"] == "https://me.github.io/scanner/" and codes[0]["key"] == "privkey"
+    assert codes[0]["contact"] == "https://me.github.io" and codes[0]["key"] == "privkey"
     assert codes[1]["contact"] == "https://github.com"          # only an https contact is sent to Apple
     assert parse_push_codes("SWAPP1." + _b64.urlsafe_b64encode(b'{"s":{"endpoint":"http://x"}}').decode()) == []
     assert parse_push_codes("") == []
@@ -704,7 +704,7 @@ def test_phone_notifications_are_sent_for_each_new_advert(monkeypatch):
     assert first["body"] == "Business Analyst Degree Apprenticeship 0\nBristol · closes 1 Mar · 104 UCAS"
     assert first["id"] == ad_id(items[0].url) and first["url"] == items[0].url and first["n"] == 3
     assert sent[2]["data"]["title"] == "+1 more" and sent[2]["data"]["id"] == ""
-    assert sent[0]["claims"] == {"sub": "https://me.github.io/scanner/"} and sent[0]["key"] == "privkey"
+    assert sent[0]["claims"] == {"sub": "https://me.github.io"} and sent[0]["key"] == "privkey"
     assert sent[0]["headers"] == {"Urgency": "high"} and sent[0]["ttl"] == 2 * 86400
     assert n.push_status["sent"] == 3 and n.push_status["last_ok"] and not n.push_status["error"]
 
@@ -845,3 +845,19 @@ def test_job_board_search_pages_are_not_adverts():
 def test_company_names_in_capitals_are_tidied(raw, tidy):
     from scanner.sources.base import tidy_company
     assert tidy_company(raw) == tidy
+
+
+def test_push_contact_is_accepted_by_the_vapid_library():
+    """The real library (as GitHub installs it) must accept the contact and sign with the phone's key."""
+    pytest.importorskip("pywebpush")
+    from cryptography.hazmat.primitives.asymmetric import ec
+    from py_vapid import Vapid
+    from scanner.notify import parse_push_codes
+    d = ec.generate_private_key(ec.SECP256R1()).private_numbers().private_value.to_bytes(32, "big")
+    key = _b64.urlsafe_b64encode(d).decode().rstrip("=")
+    code = json.dumps({"s": {"endpoint": "https://web.push.apple.com/QAbc", "keys": {"p256dh": "x", "auth": "y"}},
+                       "k": key, "c": "https://wtgts.github.io/apprenteships/"})
+    (c,) = parse_push_codes("SWAPP1." + _b64.urlsafe_b64encode(code.encode()).decode().rstrip("="))
+    assert c["contact"] == "https://wtgts.github.io"
+    headers = Vapid.from_string(private_key=c["key"]).sign({"sub": c["contact"], "aud": "https://web.push.apple.com"})
+    assert headers["Authorization"].startswith("vapid t=")

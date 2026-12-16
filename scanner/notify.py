@@ -24,6 +24,7 @@ from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from datetime import datetime, timezone
 from typing import Any, Dict, List, Optional
+from urllib.parse import urlparse
 
 import requests
 
@@ -57,7 +58,9 @@ def parse_push_codes(raw: str) -> List[Dict[str, Any]]:
             if not (str(sub["endpoint"]).startswith("https://") and sub["keys"]["p256dh"] and sub["keys"]["auth"]
                     and d["k"]):
                 raise ValueError("incomplete")
-            contact = d.get("c") if str(d.get("c", "")).startswith("https://") else "https://github.com"
+            # Apple wants a contact address (VAPID "sub"); py-vapid only accepts a bare https://host
+            host = urlparse(str(d.get("c") or "")).netloc if str(d.get("c") or "").startswith("https://") else ""
+            contact = f"https://{host}" if host else "https://github.com"
             codes.append({"sub": sub, "key": d["k"], "contact": contact})
         except Exception:
             log.warning("PUSH_SETUP: a code couldn't be read - copy it again from the app's Alerts screen")
