@@ -1,3 +1,10 @@
+apprentice
+apprenticeship
+banking
+council
+county
+degree
+devon
 faa:2000059145
 faa:2000060939
 faa:2000062691
@@ -11,9 +18,22 @@ faa:2000068258
 faa:2000068267
 faa:2000068359
 faa:2000068366
-t:consumer financial services professional apprenticeship lloyds banking group
-t:corporate services kpmg
-t:cyber degree apprentice hackajob ltd
-t:degree apprentice quantity surveyor m group
-t:national apprenticeship service devon county council
-t:tax law kpmg
+financial
+group
+hackajob
+kpmg
+law
+lloyds
+ltd
+m
+professional
+quantity
+service
+services
+surveyor
+t:consumer
+t:corporate
+t:cyber
+t:degree
+t:national
+t:tax
