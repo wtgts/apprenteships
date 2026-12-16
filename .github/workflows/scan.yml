@@ -1,0 +1,145 @@
+# Runs the scanner on GitHub's free servers every hour - your phone and computer can be off.
+# Each run updates the phone app (published with GitHub Pages) and sends a notification to your
+# phone for every new apprenticeship that fits. Setup: README section "The phone app".
+name: Apprenticeship scan
+
+on:
+  schedule:
+    - cron: "23 * * * *"           # every hour (GitHub sometimes starts it 5-30 minutes late)
+  workflow_dispatch:               # the "Run workflow" button
+    inputs:
+      mode:
+        description: What to do
+        type: choice
+        default: scan now
+        options:
+          - scan now                   # a quick check, or a full scan if one is due
+          - full scan of every source
+          - send a test notification   # then a quick check, so the app shows "Connected"
+
+concurrency:
+  group: apprenticeship-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    permissions:
+      contents: write              # saves the results table back to the repo
+    outputs:
+      app: ${{ steps.app.outputs.ready }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      # The scanner's memory lives in GitHub's cache (not in the repo, so the repo stays small).
+      - name: Restore scanner memory
+        uses: actions/cache/restore@v6
+        with:
+          path: |
+            state/scanner.db
+            state/push_status.json
+          key: scanner-state-${{ github.run_id }}
+          restore-keys: scanner-state-
+
+      - name: Install browser for JavaScript pages (optional)
+        if: vars.USE_PLAYWRIGHT == 'true'
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+
+      # Every hour: a quick check of Find an Apprenticeship and NHS Jobs, where most adverts appear.
+      # About every 6 hours: a full scan of every source (employer pages, watchlist, job boards).
+      - name: Scan
+        env:
+          MODE: ${{ github.event.inputs.mode }}
+          PUSH_SETUP: ${{ secrets.PUSH_SETUP }}
+          FAA_API_KEY: ${{ secrets.FAA_API_KEY }}
+          REED_API_KEY: ${{ secrets.REED_API_KEY }}
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+          JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+        run: |
+          if [ "$MODE" = "send a test notification" ]; then
+            python -m scanner --test-notify
+          fi
+          if [ "$MODE" = "full scan of every source" ]; then
+            python -m scanner
+          else
+            python -m scanner --auto
+          fi
+
+      - name: Save scanner memory
+        if: always()
+        uses: actions/cache/save@v6
+        with:
+          path: |
+            state/scanner.db
+            state/push_status.json
+          key: scanner-state-${{ github.run_id }}
+
+      # Commit the small text files when they change: the results table (open output/opportunities.csv
+      # on GitHub to see it) and the list of adverts already notified (a backup of the memory).
+      # A public repo with no commits for 60 days has its schedule paused by GitHub, so an empty
+      # commit is made once a month if nothing else has been.
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "apprenticeship-scanner"
+          git config user.email "actions@users.noreply.github.com"
+          for f in output/opportunities.csv state/notified.txt; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Scan results $(date -u +'%Y-%m-%d %H:%M')"
+          elif [ $(( $(date +%s) - $(git log -1 --format=%ct) )) -gt $(( 30 * 86400 )) ]; then
+            git commit -q --allow-empty -m "Keep the hourly scan switched on"
+          fi
+          git pull --rebase --quiet || true
+          git push --quiet
+
+      - name: Check the phone app was built
+        id: app
+        if: always()
+        run: if [ -f output/app/index.html ]; then echo "ready=yes" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Upload the phone app
+        if: always() && steps.app.outputs.ready == 'yes'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: output/app
+
+  # Publishes the app at https://YOUR-NAME.github.io/REPO-NAME/
+  # (Settings > Pages > Source must be "GitHub Actions").
+  app:
+    needs: scan
+    if: always() && needs.scan.outputs.app == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Publish the phone app
+        id: deploy
+        uses: actions/deploy-pages@v5

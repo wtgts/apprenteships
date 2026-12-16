@@ -1,0 +1,338 @@
+# Adverts found during research. Each link was opened and checked on 16 Dec 2026.
+#
+# Every link goes to a specific apprenticeship advert, apart from Bishop Fleming
+# (their early-careers job board - see its note). The scanner re-opens every link
+# each time it runs:
+#   * it hides an advert once its closing date has passed, and
+#   * it moves an advert to "No longer available" if the page says it has closed or has gone.
+#
+# status:  open        - advert is live with a closing date in the future
+#          rolling     - advert is live with no fixed closing date (closes when filled)
+#          unconfirmed - couldn't be checked; check it yourself before relying on it
+#          closed      - closed early (kept so the report shows what happened)
+# closes:  YYYY-MM-DD (leave blank for rolling)
+#
+# Removed after checking (kept here so you know why they're gone):
+#   Trowers & Hamlins, Exeter solicitor   - needs ABB (128 UCAS), above your 112
+#   TLT, Bristol solicitor                - needs ABB (128 UCAS)
+#   KPMG audit, Bristol/Plymouth          - asks for 120 UCAS (BBB)
+#   Burges Salmon legal apprenticeship    - closed 9 Nov 2026
+#   BDO audit school leaver, Bristol      - closed 6 Dec 2026 (the 16 Dec re-advert is South East offices only)
+#   Babcock degree apprenticeships        - closed 7 Dec 2026
+#   Lloyds Accounting & Finance DA        - closed 1 Dec 2026
+#   Hollis Global surveyor, Bristol       - closed 30 Nov 2026
+#   EY audit apprenticeship 2027          - listings disagree; Prospects says closed
+#   BAM Construct QS, Bristol             - the advert itself is Level 4 (Level 6 comes later)
+#   Deloitte, Environment Agency, VOA     - no South West advert open yet (on the watchlist)
+#
+# Also found by the 16 Dec 2026 full scan and ruled out after opening each one:
+#   Lloyds Risk, Audit Practitioner, Housing & Property, Digital Product Manager - Level 3 or 4 (and
+#                                           Risk's Bristol intake closed 15 Dec; the others are Edinburgh/Manchester)
+#   Babcock Devonport Finance, Quantity Surveyor, Data Analytics - Level 4 (close 7 Jan / 11 Mar 2027)
+#   Babcock Devonport Improvement Specialist - same programme as the Cavendish Nuclear (Babcock) advert below
+#   Babcock Bristol Health, Safety & Environment - not on Find an Apprenticeship at Level 5-7, so probably Level 3-4
+#   KPMG Consulting, Tax & Law, Corporate Services - not open yet ("sign up to hear first when we open")
+#   NHS Dorset Senior Intelligence Analyst Apprentice (Level 7, Dorchester or Chippenham, closes 3 Jan 2027)
+#                                         - needs a Level 4+ qualification or analyst experience, not just A levels
+#   Deutsche Bank Technology, Data & Innovation - Birmingham
+#   PKF Smith Cooper Business Services   - Ashbourne, Derbyshire
+#   Pearson May Part Qualified Chartered Accountant - for people already part-way through accountancy exams
+#
+# region: national - advert says the role could be based anywhere in the UK. These show under
+#          "worth checking": ask the employer whether a South West base or project is possible.
+
+- company: Lloyds Banking Group
+  role: Consumer Financial Services Professional Apprentice (Level 6 degree apprenticeship)
+  location: Bristol (BS1 5LF)
+  closes: 2026-12-29
+  status: open
+  level: 6
+  entry: "96 UCAS points in any subjects, plus GCSE English and Maths at grade 4"
+  fit: Strong - Business / Economics
+  url: https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062691
+  note: "£27,400, 35 hours a week, 3 years, starts 1 Apr 2027, 2 places. Training with Kaplan; Chartered Banker Institute qualification. Closes soon."
+
+- company: AtkinsRéalis
+  role: Project Manager Degree Apprentice - Buildings and Places - Bristol
+  location: Bristol (Aztec West, BS32 4RZ)
+  closes: 2027-02-25
+  status: open
+  level: 6
+  entry: "96 UCAS points from A levels in any subject; GCSE English and Maths at grade C (4)"
+  fit: Strong - Business (project management)
+  url: https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068366
+  note: "£27,495 a year, 4 years, BSc Project Management with the University of Cumbria, starts 6 Sep 2027, 1 place. Found by the scanner's live search on 16 Dec 2026. AtkinsRéalis closed its Swindon QS advert early, so apply soon."
+
+- company: AtkinsRéalis
+  role: Project Manager Degree Apprentice - Defence - Bristol
+  location: Bristol (Aztec West, BS32 4RZ)
+  closes: 2027-02-25
+  status: open
+  level: 6
+  entry: "96 UCAS points from A levels in any subject; GCSE English and Maths at grade C (4)"
+  fit: Strong - Business (project management)
+  url: https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068359
+  note: "£27,495 a year, 4 years, BSc Project Management with the University of Cumbria, starts 6 Sep 2027, 3 places. Found by the scanner's live search on 16 Dec 2026. AtkinsRéalis closed its Swindon QS advert early, so apply soon."
+
+- company: AtkinsRéalis
+  role: Project Manager Degree Apprentice - Project Delivery Practice - Transportation - Bristol
+  location: Bristol (Aztec West, BS32 4RZ)
+  closes: 2027-02-25
+  status: open
+  level: 6
+  entry: "96 UCAS points from A levels in any subject; GCSE English and Maths at grade C (4)"
+  fit: Strong - Business (project management)
+  url: https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068267
+  note: "£29,328 a year, 4 years, BSc Project Management with the University of Cumbria, starts 6 Sep 2027, 1 place. Found by the scanner's live search on 16 Dec 2026. AtkinsRéalis closed its Swindon QS advert early, so apply soon."
+
+- company: AtkinsRéalis
+  role: Project Manager Degree Apprentice - Nuclear - Bristol
+  location: Bristol (Aztec West, BS32 4RZ)
+  closes: 2027-02-25
+  status: open
+  level: 6
+  entry: "96 UCAS points from A levels in any subject; GCSE English and Maths at grade C (4)"
+  fit: Strong - Business (project management)
+  url: https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066270
+  note: "£29,328 a year, 4 years, BSc Project Management with the University of Cumbria, starts 6 Sep 2027, 3 places. Found by the scanner's live search on 16 Dec 2026. AtkinsRéalis closed its Swindon QS advert early, so apply soon."
+
+- company: Rolls-Royce
+  role: Enterprise (Aerospace) Business Degree Apprenticeship
+  location: Bristol
+  closes: 2027-02-19
+  status: open
+  level: 6
+  entry: "96 UCAS points from 3 A levels, including a numerical or business-related A level at grade C or above; 5 GCSEs at grade 4 incl. Maths and English Language"
+  fit: Strong - Business / Economics (both count as business-related)
+  url: https://www.gradcracker.com/hub/116/rolls-royce/degree-apprenticeship/88748/enterprise-aerospace-business-degree-apprenticeship
+  also: https://targetjobs.co.uk/jobs/enterprise-aerospace-business-degree-apprenticeship-bristol-uk-263393
+  note: "£23,933 + benefits, 4 years. Rolls-Royce may close the advert early if it gets a lot of applications."
+
+- company: Rolls-Royce
+  role: Project Management Degree Apprenticeship (BSc Project Management)
+  location: Bristol
+  closes: 2027-02-19
+  status: open
+  level: 6
+  entry: "96 UCAS points from 3 A levels; 2 GCSEs at grade 4 incl. Maths and English Language"
+  fit: Strong - Business
+  url: https://www.gradcracker.com/hub/116/rolls-royce/degree-apprenticeship/88750/project-management-degree-apprenticeship
+  also: https://targetjobs.co.uk/jobs/project-management-degree-apprenticeship-bristol-uk-263397
+  note: "£23,933 + benefits, 4 years. May close early."
+
+- company: Rolls-Royce
+  role: Supply Chain Management Degree Apprenticeship
+  location: Bristol
+  closes: ""
+  status: rolling
+  level: 6
+  entry: "112 UCAS points from 3 A levels in any subject; 2 GCSEs at grade 4 incl. Maths and English Language"
+  fit: Strong - Business / Economics
+  url: https://targetjobs.co.uk/jobs/supply-chain-management-degree-apprenticeship-bristol-uk-263401
+  note: "No closing date on the advert (the Derby version closes 19 Feb 2027). Assessment centres in March. May close early - apply soon."
+
+- company: Forestry Commission
+  role: Development Woodland Officer - Degree Apprenticeship - South West (Level 6 Professional Forester)
+  location: Exeter (Bullers Hill) or Bristol
+  closes: 2027-02-21
+  status: open
+  level: 6
+  entry: "No A level grades asked for - GCSE English and Maths at grade C (4) only"
+  fit: Good - Geography / environment
+  url: https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068258
+  note: "£27,903, 37 hours a week, 3 years, starts 1 May 2027, 1 place. A Civil Service role: you apply on Civil Service Jobs through the advert's Apply button."
+
+- company: Government Economic Service (Civil Service)
+  role: Government Economic Service Degree Apprenticeship Programme 2027 (BSc Economics, University of Kent)
+  location: Bristol among the listed cities (check the Civil Service Jobs advert)
+  closes: 2027-01-06
+  status: open
+  level: 6
+  entry: "96 UCAS points (e.g. CCC), not counting General Studies; 5 GCSEs incl. Maths at grade 6 (B) and English Language at grade 4 (C)"
+  fit: Strong - Economics
+  url: https://www.gov.uk/government/publications/the-government-economic-service-degree-level-apprenticeship
+  note: "The official page says applications are open from 9 Dec 2026 to 6 Jan 2027. Note the GCSE Maths grade 6. You must have lived in the UK for the 3 years before the start."
+
+- company: Forvis Mazars
+  role: Audit - Industry & Services - School Leaver - Bristol - September 2027 (ACA, Level 7)
+  location: Bristol
+  closes: ""
+  status: rolling
+  level: 7
+  entry: "112 UCAS tariff points from your top three A levels (achieved or predicted); GCSE Maths and English Language at grade 4"
+  fit: Good - Business / Economics
+  url: https://targetjobs.co.uk/jobs/audit-industry-services-school-leaver-bristol-september-2027-256481
+  note: "No fixed closing date - closes when places are filled. (The other listing of this advert, ID 262049, has been taken down.)"
+
+- company: Forvis Mazars
+  role: Audit - Mid Market - School Leaver - Bristol - September 2027 (ACA, Level 7)
+  location: Bristol
+  closes: ""
+  status: rolling
+  level: 7
+  entry: "112 UCAS tariff points from your top three A levels (achieved or predicted); GCSE Maths and English Language at grade 4"
+  fit: Good - Business / Economics
+  url: https://targetjobs.co.uk/jobs/audit-mid-market-school-leaver-bristol-september-2027-262027
+  note: "No fixed closing date - closes when places are filled."
+
+- company: Bishop Fleming
+  role: School Leaver Trainee Accountant - ACA & ACA/CTA - September 2027 Start (Level 7)
+  location: Bristol, Exeter, Plymouth or Cheltenham (one advert per office)
+  closes: ""
+  status: unconfirmed
+  level: 7
+  entry: "Last year's adverts: 3 A levels at CCC / 96 UCAS + 9 GCSEs at grade 4 incl. Maths and English - check the 2027 advert"
+  fit: Good - Business / Economics
+  url: https://bishopfleming.wd3.myworkdayjobs.com/en-US/BF/?workerSubType=f2137beb612f10145962d018983a0001
+  note: "Link opens Bishop Fleming's early-careers job board - pick your office. Their site blocks automatic checks, so this couldn't be confirmed on 16 Dec; search results said it opened 2 Sep 2026."
+
+- company: Cavendish Nuclear
+  role: Improvement Specialist apprenticeship (Level 5 higher apprenticeship)
+  location: Plymouth - HMS Drake naval base (PL2 2BG)
+  closes: 2027-03-11
+  status: open
+  level: 5
+  entry: "3 A levels at grade C or above (CCC, 96 UCAS) or BTEC/IB/Access equivalent; 5 GCSEs at grade C (4) incl. Maths, English and Science"
+  fit: Good - Business (business improvement and operations)
+  url: https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068209
+  note: "£23,362 rising each year, 35 hours a week, 2 years, starts 1 Sep 2027, 2 places. Training with City College Plymouth (PMI). Defence site: sole UK nationals only, and you need SC security clearance."
+
+- company: Yunex Traffic
+  role: Degree Apprentice - Data Analytics Engineer (Level 5 Data Engineer)
+  location: Christchurch, Dorset (BH23 6BU) - hybrid, 2 days a week at home
+  closes: 2026-12-31
+  status: open
+  level: 5
+  entry: "3 A levels at grade C or above (or BTEC equivalent); GCSE English and Maths at grade 4"
+  fit: Possible - data / analytics (Economics and Geography both use data)
+  url: https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000065539
+  note: "£20,000, 37.5 hours a week, 4 years, starts 31 Aug 2027, 1 place. Training with Cambridge Spark. Closes soon."
+
+- company: M Group
+  role: Degree Apprentice Quantity Surveyor (Level 6)
+  location: Iron Acton, Bristol (BS37) - site/area based
+  closes: 2026-12-29
+  status: open
+  level: 6
+  entry: "No A level grades given on the advert - ask before applying. Needs a driving licence and willingness to travel"
+  fit: Possible - Business (the commercial side of energy projects)
+  url: https://www.totaljobs.com/job/degree-apprentice-quantity-surveyor/m-group-job108335096
+  note: "£25,500 + benefits, energy infrastructure. Closing date as found by the scanner - check the advert."
+
+- company: WM Morrison Supermarkets (Morrisons)
+  role: Retail Degree Apprenticeship (Level 6 Retail Leadership degree, University of Bradford)
+  location: Chippenham, Wiltshire (Cepen Park North, SN14 6UZ) - one of 9 stores you can pick
+  closes: 2027-02-01
+  status: open
+  level: 6
+  entry: "112 UCAS points in any subjects; GCSE English and Maths at grade 4"
+  fit: Good - Business (store management and leadership)
+  url: https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000060939
+  note: "Competitive wage, 37.5 hours a week incl. early starts, late finishes, nights and weekends, 3 years, starts 1 Sep 2027. Choose Chippenham as your location when you apply."
+
+- company: Pearson May
+  role: Trainee Chartered Accountant (ACA)
+  location: Bath, Trowbridge or Chippenham (pick an office)
+  closes: 2026-12-24
+  status: open
+  level: 7
+  entry: "No grades given on the advert - ask before applying"
+  fit: Good - Business / Economics
+  url: https://train.icaew.com/job/6618557/trainee-chartered-accountant
+  note: "£20,000-£30,000. Listed under AAT-ACA, graduate and ICAEW apprenticeship roles, and the firm says it 'can be flexible on the desired study route' - email them to check they take school leavers on the ACA apprenticeship. Closes soon."
+
+- company: Laing O'Rourke
+  role: 2027 Digital Engineering (GIS) Apprentice (Level 6 Geospatial Mapping and Science degree)
+  location: National role - project sites across the UK
+  region: national
+  closes: 2027-01-03
+  status: open
+  level: 6
+  entry: "No qualifications listed on the advert - ask before applying"
+  fit: Strong - Geography (GIS, mapping and spatial data)
+  url: https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068006
+  note: "Competitive wage, 40 hours a week, 5 years, starts 1 Sep 2027, 1 place. Degree with the University of East London. Ask which projects you'd be based on."
+
+- company: Laing O'Rourke
+  role: 2027 Geospatial Engineering Apprentice (Level 6 Geospatial Mapping and Science degree)
+  location: National role - project sites across the UK
+  region: national
+  closes: 2027-01-03
+  status: open
+  level: 6
+  entry: "No qualifications listed - but the duties list asks for experience of traversing and levelling, so check it suits a school leaver"
+  fit: Good - Geography (land surveying)
+  url: https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067449
+  note: "Competitive wage, 40 hours a week, 5 years, starts 1 Sep 2027, 1 place. University of East London."
+
+- company: Laing O'Rourke
+  role: 2027 Quantity Surveying Apprenticeship (Level 6 Chartered Surveyor degree)
+  location: National - you may work away from home at project sites across the UK
+  region: national
+  closes: 2027-01-03
+  status: open
+  level: 6
+  entry: "No qualifications listed on the advert - ask before applying"
+  fit: Possible - Business (project costs, contracts and commercial work)
+  url: https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067459
+  note: "Competitive wage with yearly rises, 40 hours a week, 5 years, starts 1 Sep 2027, 10 places. Support is given if you live away from home."
+
+- company: Molson Coors Beverage Company
+  role: Sales Degree Apprentice (Level 6 Business-to-Business Sales Professional degree)
+  location: Mobile role - could be placed in any area of the UK
+  region: national
+  closes: 2027-01-15
+  status: open
+  level: 6
+  entry: "No A levels listed - GCSE Maths, English and Science at grade 5"
+  fit: Good - Business (sales and customer relationships)
+  url: https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000059145
+  note: "£23,500 + 5.5% target bonus, 35 hours a week, starts 6 Sep 2027, 2 places. Degree with Middlesex University. Ask which area you'd cover."
+
+# ---- Closed early: these adverts closed before their advertised closing date.
+# Employers often close early once they have enough applicants - the scanner alerts
+# you as soon as a new advert appears, so you can apply in the first few days.
+
+- company: AtkinsRéalis
+  role: Quantity Surveyor Degree Apprentice - Buildings and Places
+  location: Swindon (SN1 1DW)
+  closes: 2026-12-16
+  status: closed
+  level: 6
+  entry: "A level any subject, grade C (96 UCAS)"
+  fit: Good - Business / Economics
+  url: https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068272
+  note: "Advertised to close 25 Feb 2027; closed on 16 Dec 2026."
+
+- company: Dalcour Maclaren
+  role: Chartered Surveyor (Rural) Degree Apprenticeship (Bristol, Tewkesbury and Cirencester adverts)
+  location: Bristol (BS35 3QH), Tewkesbury (GL20 6FD), Cirencester (GL7 5JB)
+  closes: 2026-12-15
+  status: closed
+  level: 6
+  entry: ""
+  fit: Strong - Geography / land & property
+  url: https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000059345
+  note: "All three adverts (VAC2000059345, VAC2000059355, VAC2000059363) closed on 15 Dec 2026; advertised to close 22 Jan 2027."
+
+- company: VWV (Veale Wasbrough Vizards)
+  role: Solicitor Apprentice (Level 7)
+  location: Bristol (BS1 4QA)
+  closes: 2026-12-12
+  status: closed
+  level: 7
+  entry: ""
+  fit: Possible - law accepts any A level subjects
+  url: https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067430
+  note: "Advertised to close 21 Jan 2027; closed on 12 Dec 2026."
+
+- company: Arcadis
+  role: Apprentice Quantity Surveyor (BSc Chartered Surveying degree apprenticeship)
+  location: Bristol (BS2 0JJ)
+  closes: 2026-11-30
+  status: closed
+  level: 6
+  entry: ""
+  fit: Good - Business / Economics
+  url: https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064590
+  note: "Closed on 30 Nov 2026."

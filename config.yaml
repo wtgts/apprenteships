@@ -1,0 +1,47 @@
+# ------------------------------------------------------------------------------
+# Apprenticeship scanner settings. Edit freely; anything left out uses a default.
+# API keys and notification details go in a .env file (copy .env.example), NOT here.
+# ------------------------------------------------------------------------------
+
+profile:
+  a_levels: [Economics, Business, Geography]
+  max_ucas_points: 112          # BBC = 112. Adverts asking for more are filtered out.
+  levels: [5, 6, 7]             # higher (5: foundation degree / HND level), degree (6), master's (7)
+  gcse:                         # optional - fill in to flag adverts needing higher GCSEs
+    maths: null                 # e.g. 6
+    english: null               # e.g. 5
+  min_fit: possible             # strong | good | possible | any  (how close to your subjects)
+  exclude_if_degree_required: true
+  exclude_internal_only: true
+
+notify:
+  buckets: [match, likely, check]   # every new apprenticeship worth a look; remove check for fewer alerts
+  closing_reminder_days: 5      # reminder this many days before a notified advert closes
+  desktop: true                 # pop-up on the computer running the scanner
+  watch_alerts: true            # employer page opened / changed / usual opening month
+
+sources:
+  faa_api:
+    include_nhs_and_civil_service: true
+  faa_website:
+    enabled: auto               # auto = used when there is no FAA_API_KEY or the API fails
+  nhs_jobs:
+    enabled: true
+  pages:
+    enabled: true
+    file: data/pages.yaml
+  watchlist:
+    enabled: true
+    file: data/watchlist.yaml
+
+linkcheck:                      # opens every advert link before showing or sending it
+  enabled: true                 # drops adverts that say they've closed, have expired or were removed
+  max_checks_per_scan: 80
+  recheck_hours: 20             # live links are re-checked about once a day
+
+http:
+  delay_seconds: 1.5            # pause between requests to the same website (be polite)
+
+schedule:                       # used by "python -m scanner --auto" (GitHub runs it every hour)
+  full_every_hours: 6           # how often to check every source; the other runs are a quick check of:
+  quick_sources: [faa_api, faa_website, nhs_jobs]

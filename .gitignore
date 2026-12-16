@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+output-demo/
+state-demo/
+.venv/
+state/scanner.db
+output/app/
+state/push_status.json

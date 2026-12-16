@@ -1,0 +1,286 @@
+# Employer / scheme pages the scanner watches for "applications open" (the up-and-coming list).
+#
+# Fields:
+#   name        what it is
+#   url         page to watch (if it breaks, the report shows "error": find the new page and paste it here)
+#   locations   South West offices
+#   programmes  degree-level schemes that suit Economics / Business / Geography
+#   entry       typical entry requirement found in research (Dec 2026) - always check the advert
+#   opens       months applications have usually opened in past years (1 = Jan ... 12 = Dec).
+#               You get a reminder at the start of each of these months.
+#   fit         strong / good / possible
+#   disabled    true to stop watching
+#
+# Every URL was checked against search results on 16 Dec 2026. Sites move pages: if the
+# report shows "error" for one, search "<employer> apprenticeships" and paste the new URL.
+
+# ----------------------------------------------------------------- Government / public sector
+- name: Government Economic Service - Economist Degree Apprenticeship
+  url: https://www.gov.uk/government/publications/the-government-economic-service-degree-level-apprenticeship
+  locations: Bristol + other UK cities (location list changes each year)
+  programmes: Professional Economist L6 - BSc Economics (University of Kent), 4 years, guaranteed civil service job
+  entry: "Earlier rounds: CCC / 96 UCAS + GCSE Maths grade 6. Kent listed 120 typical for 2026 - check the 2027 advert."
+  opens: [11, 12]
+  fit: strong
+
+- name: Civil Service Careers - GES apprenticeship how to apply
+  url: https://www.civil-service-careers.gov.uk/ges-how-to-apply-for-our-apprenticeship-programme
+  locations: As above
+  programmes: Application guide + test practice for the GES degree apprenticeship
+  entry: See above
+  opens: [12]
+  fit: strong
+
+- name: Environment Agency - apprenticeships
+  url: https://environmentagencycareers.co.uk/apprenticeships
+  locations: Offices across England incl. Bristol, Exeter, Bodmin, Blandford, Bridgwater (varies by advert)
+  programmes: Environmental Practitioner (Degree) L6 - changing to Sustainability Management for 2027
+  entry: "BBC at A level (ideally science-based or Geography) + GCSE Maths & English grade 4"
+  opens: [1, 2, 3]
+  fit: strong
+
+- name: UK Hydrographic Office (Taunton) - apprenticeships
+  url: https://www.admiralty.co.uk/ukho/careers/apprenticeships
+  locations: Taunton, Somerset
+  programmes: Geospatial Mapping & Science Specialist (Degree) L6, other L2-L7 apprenticeships
+  entry: "Standard suggests 3 A levels at C or above (96 UCAS) - set per advert"
+  opens: [1, 2, 3]
+  fit: strong
+
+- name: Met Office (Exeter) - careers
+  url: https://careers.metoffice.gov.uk/join-us/search-our-jobs
+  locations: Exeter, Devon
+  programmes: Digital & Technology Solutions degree (with University of Exeter), commercial / business apprenticeships
+  entry: Set per advert
+  opens: [1, 2, 3]
+  fit: possible
+
+- name: DE&S (MOD Abbey Wood, Bristol) - apprenticeships
+  url: https://des.mod.uk/careers/corporate-services-group-degree-apprenticeship/
+  locations: Abbey Wood, Bristol
+  programmes: Corporate Services Group Degree Apprenticeship (BSc Management & Business / Chartered Manager) - not run in 25/26, watch for return; Project Delivery
+  entry: "Corporate scheme TBC; software/engineering schemes need Maths"
+  opens: [1, 2]
+  fit: good
+
+- name: Bristol City Council - apprenticeships
+  url: https://www.bristol.gov.uk/apprenticeships/about-apprenticeships
+  locations: Bristol
+  programmes: Council degree apprenticeships (planning, surveying, civil engineering, social work, management)
+  entry: Set per advert
+  opens: []
+  fit: good
+
+- name: Devon County Council - young people's jobs & apprenticeships
+  url: https://www.devon.gov.uk/workingfordevon/work-in/early-careers/step-in/
+  locations: Devon
+  programmes: Council apprenticeships incl. degree-level
+  entry: Set per advert
+  opens: []
+  fit: possible
+
+# ----------------------------------------------------------------- Police (Police Constable Degree Apprenticeship, L6)
+- name: Avon and Somerset Police - Police Constable Degree Apprenticeship
+  url: https://www.avonandsomerset.police.uk/apply/jobs-and-volunteering/police-officer/police-constable-degree-apprenticeship/
+  locations: Bristol, Bath, Somerset
+  programmes: PCDA L6 - BSc Professional Policing Practice, 3 years, paid
+  entry: "Level 3 - 2 A levels (any grades) or equivalent; 17+ to apply, 18 to start; full manual driving licence by offer stage"
+  opens: []
+  fit: possible
+
+- name: Devon and Cornwall Police - officer recruitment
+  url: https://recruitment.devon-cornwall.police.uk/pasc-pcdc/police-officer-pathways/police-constable-degree-apprenticeship-pcda/
+  locations: Devon, Cornwall, Isles of Scilly
+  programmes: Police officer entry routes (check whether PCDA is currently offered)
+  entry: "2 A levels / Level 3 for PCDA"
+  opens: []
+  fit: possible
+
+- name: Dorset Police - officer recruitment
+  url: https://recruitment.dorset.police.uk/pasc-pcdc/police-officer-pathways/police-constable-degree-apprenticeship-pcda/
+  locations: Dorset
+  programmes: Police officer entry routes (check whether PCDA is currently offered)
+  entry: "2 A levels / Level 3 for PCDA"
+  opens: []
+  fit: possible
+
+- name: Joining the Police - which forces are recruiting
+  url: https://www.joiningthepolice.co.uk/application-process/ways-in-to-policing/apprenticeship-pcda-entry-route
+  locations: All forces incl. Gloucestershire & Wiltshire
+  programmes: Shows which forces are recruiting by route
+  entry: "-"
+  opens: []
+  fit: possible
+
+# ----------------------------------------------------------------- Banking, finance, accountancy
+- name: Lloyds Banking Group - apprenticeships
+  url: https://www.lloydsbankinggrouptalent.com/our-opportunities/apprenticeships/
+  locations: Bristol (big hub), Cheltenham
+  programmes: Accounting & Finance Degree Apprenticeship (BSc, Manchester Met), Consumer Financial Services Professional, Data, Audit, Risk
+  entry: "96-104 UCAS points + GCSE Maths & English 4"
+  opens: [9, 10]
+  fit: strong
+
+- name: KPMG - apprenticeships (KPMG360 etc.)
+  url: https://www.kpmgcareers.co.uk/school-leavers
+  locations: Bristol, Plymouth
+  programmes: Audit, Tax, Consulting degree / Level 7 apprenticeships
+  entry: "Usually 120 UCAS (BBB) - KPMG says apply if you're a few points short"
+  opens: [9, 10]
+  fit: strong
+
+- name: PwC - school & college leaver programmes
+  url: https://www.pwc.co.uk/careers/early-careers/entry-level.html
+  locations: Bristol (audit), others
+  programmes: Entry-level apprenticeships, Flying Start degrees (Business Management, Accounting)
+  entry: "Some programmes ~112 UCAS; Flying Start uses the partner university's offer"
+  opens: [9, 10]
+  fit: strong
+
+- name: EY - school leaver programmes
+  url: https://ukstudents.ey.com/
+  locations: Bristol
+  programmes: Business Apprenticeship (Business Leadership & Management degree), Audit apprenticeship
+  entry: "Historically 112 UCAS; EY says it doesn't screen out on grades alone"
+  opens: [9, 10, 11]
+  fit: strong
+
+- name: Deloitte - BrightStart apprenticeships
+  url: https://www.deloitte.com/uk/en/pages/careers/articles/early-careers-programmes.html
+  locations: Bristol + national
+  programmes: BrightStart degree / Level 7 apprenticeships (audit, tax, consulting)
+  entry: "104 UCAS from top three A levels; must not already have a degree"
+  opens: [9, 10]
+  fit: strong
+
+- name: Forvis Mazars - school leavers
+  url: https://careers-uk.forvismazars.com/early-careers/school-leaver-and-graduates/
+  locations: Bristol, Poole
+  programmes: Audit / Tax / Accounting school-leaver apprenticeships (professional qualification)
+  entry: "Up to 112 UCAS reported; check level of each programme"
+  opens: [10, 11]
+  fit: good
+
+- name: Grant Thornton - early careers job search
+  url: https://www.grantthornton.co.uk/careers/early-careers/
+  locations: Bristol
+  programmes: Audit / Tax / Insolvency school-leaver programmes
+  entry: "Flexible - considers grades alongside strengths"
+  opens: [9, 10, 11]
+  fit: good
+
+- name: BDO - school leavers
+  url: https://careers.bdo.co.uk/school-leavers
+  locations: Bristol
+  programmes: Audit / Tax / Advisory school-leaver apprenticeships
+  entry: "3 A levels A*-C; BDO does not use UCAS points. Bristol 2027 intake closed 6 Dec 2026; the advert re-posted 16 Dec (closes 3 Jan 2027) is for South East offices only - watch for Bristol next autumn"
+  opens: [9, 10]
+  fit: good
+
+- name: PKF Francis Clark - careers
+  url: https://careers.pkf-francisclark.co.uk/trainee-accountant-jobs/
+  locations: Exeter, Plymouth, Taunton, Truro, Torquay, Salisbury, Bristol
+  programmes: Trainee accountant / school leaver routes
+  entry: Set per advert
+  opens: [10, 11, 12, 1]
+  fit: good
+
+- name: Bishop Fleming - early careers jobs
+  url: https://bishopfleming.wd3.myworkdayjobs.com/en-US/BF/?workerSubType=f2137beb612f10145962d018983a0001
+  # their careers site forwards here; the page needs a browser to read (install Playwright - see README)
+  locations: Bristol, Exeter, Plymouth, Cheltenham
+  programmes: School Leaver Trainee Accountant - ACA & ACA/CTA (Level 7 apprenticeship, 4 years)
+  entry: "3 A levels at CCC / 96 UCAS + 9 GCSEs at 4 incl. Maths & English (2026 adverts)"
+  opens: [10, 11, 12, 1]
+  fit: good
+
+- name: Hargreaves Lansdown - careers
+  url: https://careers.hl.co.uk/
+  locations: Bristol
+  programmes: Has run Level 6 apprenticeships (e.g. Technology Risk)
+  entry: Set per advert
+  opens: []
+  fit: good
+
+- name: Nationwide Building Society - early careers
+  url: https://nationwide-jobs.co.uk/early-careers/apprenticeship
+  locations: Swindon
+  programmes: Degree apprenticeships (data, technology, business)
+  entry: Set per advert
+  opens: [9, 10]
+  fit: good
+
+- name: J.P. Morgan - UK student programmes
+  url: https://www.jpmorganchase.com/careers/explore-opportunities/programs/financial-services-apprenticeship
+  locations: Bournemouth
+  programmes: Degree apprenticeships (technology, operations)
+  entry: Set per advert
+  opens: [9, 10]
+  fit: possible
+
+# ----------------------------------------------------------------- Industry with business / supply-chain degree routes
+- name: Rolls-Royce - apprenticeships & school leavers
+  url: https://careers.rolls-royce.com/students-and-graduates/apprenticeships-and-school-leavers/
+  locations: Bristol (Filton)
+  programmes: Supply Chain Management DA, Project Management DA, Enterprise (Aerospace) Business DA (BSc Project Management)
+  entry: "Set per advert - 2027 business adverts close ~19 Feb 2027"
+  opens: [10, 11]
+  fit: strong
+
+- name: Airbus UK - apprenticeships
+  url: https://www.airbus.com/en/careers/students-and-graduates/apprentices/apprenticeships-in-the-united-kingdom
+  locations: Filton, Bristol
+  programmes: Business / Procurement & Supply Chain degree apprenticeships
+  entry: "2024 table: 112 UCAS incl. A level Maths grade B (Maths needed - check if still required)"
+  opens: [10]
+  fit: possible
+
+- name: Babcock - jobs (search 'degree apprenticeship')
+  url: https://careers.babcockinternational.com/search-apply?jobType%5B%5D=Apprenticeships
+  locations: Plymouth (Devonport), Bristol
+  programmes: Project Management Degree Apprenticeship (L6, University of Plymouth), Higher Commercial
+  entry: Set per advert
+  opens: [9, 10, 11]
+  fit: good
+
+- name: EDF / Hinkley Point C - apprenticeships
+  url: https://careers.edfenergy.com/posts/apprenticeships
+  locations: Bridgwater, Somerset
+  programmes: Business, project and commercial apprenticeships at Hinkley Point C
+  entry: Set per advert
+  opens: [1, 2, 3]
+  fit: possible
+
+# ----------------------------------------------------------------- Surveying, property, planning, construction
+- name: Savills - apprenticeships (requirements page)
+  url: https://www.savills.co.uk/contact-us/careers/future-talent-careers/apprenticeship/apprenticeship-requirements.aspx
+  locations: Bristol, Exeter, Taunton, Bath, Cirencester, Salisbury, Wimborne, Truro (varies)
+  programmes: Chartered Surveyor Degree Apprenticeship L6 (5 yrs incl. APC) - rural, commercial, valuation, planning pathways
+  entry: "GCSE English & Maths grade 4; must live within 1 hour of the office; can't already have a degree"
+  opens: [11, 12, 1]
+  fit: strong
+
+- name: AtkinsRéalis - early careers
+  url: https://careers.atkinsrealis.com/
+  locations: Bristol, Swindon, Bath, Exeter
+  programmes: Quantity Surveying / Building Surveying / Environment / Planning degree apprenticeships
+  entry: "Swindon QS 2027: A level any subject grade C (96 UCAS)"
+  opens: [10, 11]
+  fit: strong
+
+# ----------------------------------------------------------------- Law (solicitor apprenticeships accept any A level subjects)
+- name: Burges Salmon - legal apprenticeship (Bristol)
+  url: https://www.burges-salmon.com/jobs/legal-apprenticeship-2027/
+  locations: Bristol
+  programmes: Solicitor apprenticeship (L7, 6 years)
+  entry: "Set per year - 2027 intake closed 9 Nov 2026; next intake page usually appears Sept"
+  opens: [9, 10]
+  fit: possible
+
+- name: Trowers & Hamlins - solicitor apprenticeships
+  url: https://www.trowers.com/careers/solicitor-apprenticeships
+  locations: Exeter
+  programmes: Solicitor apprenticeship (L7)
+  entry: "2027 intake asks for ABB (128 UCAS) - above your 112; closes 19 Feb 2027"
+  opens: [11, 12, 1]
+  fit: possible

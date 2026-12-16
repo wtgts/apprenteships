@@ -1,0 +1,160 @@
+# Listing pages: job boards, aggregators and provider vacancy pages with no API.
+# The scanner pulls links that look like apprenticeship adverts, reads the new ones,
+# and runs them through the same rules as everything else.
+#
+# Fields:
+#   name         label
+#   url          search results / vacancy page
+#   region       south_west if the page is already filtered to the South West
+#   render       auto (default) | always (JavaScript page - needs Playwright) | never
+#   follow       how many NEW adverts to open per scan to read requirements (default 8)
+#   keywords     words a link must contain (default: apprentic)
+#   link_pattern optional regex the advert URL must match
+#   disabled     true to skip
+
+# ------------------------------------------------------------------ Big aggregators
+- name: UCAS apprenticeship search (South West)
+  url: https://www.ucas.com/explore/search/apprenticeships?query=&refinementList%5BVacancyType%5D%5B0%5D=Apprenticeship&refinementList%5BAddresses.Region%5D%5B0%5D=South+West
+  region: south_west
+  render: always
+  follow: 10
+
+# RateMyApprenticeship is now Higherin. Its results are built by JavaScript, so these need Playwright.
+- name: Higherin - degree apprenticeships South West
+  url: https://higherin.com/search-jobs/degree-apprenticeship/all-roles/south-west
+  region: south_west
+  render: always
+  link_pattern: /jobs/\d+/
+  follow: 10
+
+- name: Higherin - higher apprenticeships South West (Level 4-5)
+  url: https://higherin.com/search-jobs/higher-apprenticeship/all-roles/south-west
+  region: south_west
+  render: always
+  link_pattern: /jobs/\d+/
+  follow: 8
+
+- name: Higherin - all degree apprenticeships
+  url: https://higherin.com/search-jobs/degree-apprenticeship
+  render: always
+  link_pattern: /jobs/\d+/
+  follow: 6
+
+- name: Apprenticetrack - all degree apprenticeships
+  url: https://www.apprenticetrack.org/roles
+  render: auto
+  follow: 6
+
+- name: Gradify - apprenticeships
+  url: https://gradify.org.uk/apprenticeships
+  render: auto
+  follow: 4
+
+- name: ICAEW - apprenticeships in South West England
+  url: https://train.icaew.com/jobs/south-west-england/icaew-apprenticeships/
+  region: south_west
+  link_pattern: /job/\d+/          # adverts only, not the job-type filter links
+  follow: 8
+
+- name: Prospects - jobs in South West England
+  url: https://www.prospects.ac.uk/browse-graduate-jobs/all-sectors/south-west-england-62
+  region: south_west
+  follow: 6
+
+# ------------------------------------------------------------------ DWP Find a Job (government)
+- name: Find a Job - degree apprenticeship - Bristol
+  url: https://findajob.dwp.gov.uk/search?q=degree+apprenticeship&w=Bristol
+  link_pattern: /details/
+  follow: 8
+- name: Find a Job - degree apprenticeship - Devon
+  url: https://findajob.dwp.gov.uk/search?q=degree+apprenticeship&w=Devon
+  link_pattern: /details/
+  follow: 8
+- name: Find a Job - degree apprenticeship - Cornwall
+  url: https://findajob.dwp.gov.uk/search?q=degree+apprenticeship&w=Cornwall
+  link_pattern: /details/
+  follow: 6
+- name: Find a Job - degree apprenticeship - Somerset
+  url: https://findajob.dwp.gov.uk/search?q=degree+apprenticeship&w=Somerset
+  link_pattern: /details/
+  follow: 6
+- name: Find a Job - degree apprenticeship - Gloucestershire
+  url: https://findajob.dwp.gov.uk/search?q=degree+apprenticeship&w=Gloucestershire
+  link_pattern: /details/
+  follow: 6
+- name: Find a Job - degree apprenticeship - Wiltshire
+  url: https://findajob.dwp.gov.uk/search?q=degree+apprenticeship&w=Wiltshire
+  link_pattern: /details/
+  follow: 6
+- name: Find a Job - degree apprenticeship - Dorset
+  url: https://findajob.dwp.gov.uk/search?q=degree+apprenticeship&w=Dorset
+  link_pattern: /details/
+  follow: 6
+
+# ------------------------------------------------------------------ GetMyFirstJob (regional pages)
+- name: GetMyFirstJob - Bristol
+  disabled: true                # town pages only list categories; its search blocks automated visits
+  url: https://www.getmyfirstjob.co.uk/apprenticeships-in/bristol
+  region: south_west
+  follow: 5
+- name: GetMyFirstJob - Exeter
+  disabled: true                # town pages only list categories; its search blocks automated visits
+  url: https://www.getmyfirstjob.co.uk/apprenticeships-in/exeter
+  region: south_west
+  follow: 5
+- name: GetMyFirstJob - Plymouth
+  disabled: true                # town pages only list categories; its search blocks automated visits
+  url: https://www.getmyfirstjob.co.uk/apprenticeships-in/plymouth
+  region: south_west
+  follow: 5
+- name: GetMyFirstJob - Swindon
+  disabled: true                # town pages only list categories; its search blocks automated visits
+  url: https://www.getmyfirstjob.co.uk/apprenticeships-in/swindon
+  region: south_west
+  follow: 5
+
+- name: Find a Job - higher apprenticeship - Bristol
+  url: https://findajob.dwp.gov.uk/search?q=higher+apprenticeship&w=Bristol
+  link_pattern: /details/
+- name: Find a Job - higher apprenticeship - Devon
+  url: https://findajob.dwp.gov.uk/search?q=higher+apprenticeship&w=Devon
+  link_pattern: /details/
+- name: Find a Job - higher apprenticeship - Cornwall
+  url: https://findajob.dwp.gov.uk/search?q=higher+apprenticeship&w=Cornwall
+  link_pattern: /details/
+- name: Find a Job - higher apprenticeship - Somerset
+  url: https://findajob.dwp.gov.uk/search?q=higher+apprenticeship&w=Somerset
+  link_pattern: /details/
+- name: Find a Job - higher apprenticeship - Gloucestershire
+  url: https://findajob.dwp.gov.uk/search?q=higher+apprenticeship&w=Gloucestershire
+  link_pattern: /details/
+- name: Find a Job - higher apprenticeship - Wiltshire
+  url: https://findajob.dwp.gov.uk/search?q=higher+apprenticeship&w=Wiltshire
+  link_pattern: /details/
+- name: Find a Job - higher apprenticeship - Dorset
+  url: https://findajob.dwp.gov.uk/search?q=higher+apprenticeship&w=Dorset
+  link_pattern: /details/
+
+# ------------------------------------------------------------------ Totaljobs (may block automated visits)
+- name: Totaljobs - degree apprenticeships Bristol
+  url: https://www.totaljobs.com/jobs/degree-apprenticeships/in-bristol
+  region: south_west
+  follow: 4
+- name: Totaljobs - degree apprenticeships Exeter
+  url: https://www.totaljobs.com/jobs/degree-apprenticeships/in-exeter
+  region: south_west
+  follow: 4
+
+# ------------------------------------------------------------------ Universities & colleges (their employer partners' vacancies)
+- name: University of Exeter - degree apprenticeship vacancies
+  url: https://www.exeter.ac.uk/degree-apprenticeships/vacancies/
+  link_pattern: ^https?://(?!(?:www\.)?exeter\.ac\.uk)   # employers' own adverts, not the university's pages
+  follow: 8
+- name: City of Bristol College - apprenticeship vacancies   # may block automated visits
+  url: https://www.cityofbristol.ac.uk/apprenticeships/local-and-national-apprenticeship-vacancies/
+  region: south_west
+  follow: 6
+- name: Devon & Cornwall Training Provider Network - vacancies
+  url: https://trainingprovider.com/apprenticeship-vacancies/
+  region: south_west
+  follow: 6

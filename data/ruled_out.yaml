@@ -1,0 +1,78 @@
+# Adverts checked by hand and ruled out. The scanner files them under "filtered out" with the reason
+# below, so they never appear in the app or reach your phone.
+#
+#   match: a part of the advert's web address that's unique to it (usually its reference number)
+#   why:   shown in the report
+#
+# Only list a specific advert here. Don't list an employer's general programme page if it could
+# reopen next year for a role that would suit you.
+
+- match: jobadvert/D9467-445-26
+  company: NHS Dorset
+  role: Senior Intelligence Analyst Apprentice (Level 7), Dorchester / Chippenham / Yeovil
+  why: needs a Level 4+ qualification or experience as an analyst (checked 16 Dec 2026)
+
+- match: job-invite/75418
+  company: Babcock
+  role: Finance Apprenticeship, Devonport
+  why: Level 4, below the Level 5-7 you asked for (checked 16 Dec 2026)
+
+- match: job-invite/76109
+  company: Babcock
+  role: Quantity Surveyor Apprenticeship, Devonport
+  why: Level 4, below the Level 5-7 you asked for (checked 16 Dec 2026)
+
+- match: job-invite/75403
+  company: Babcock
+  role: Data Analytics Apprenticeship, Devonport
+  why: Level 4, below the Level 5-7 you asked for (checked 16 Dec 2026)
+
+- match: job-invite/75467
+  company: Babcock
+  role: Improvement Specialist Apprenticeship, Devonport
+  why: the same programme as the Cavendish Nuclear Improvement Specialist advert, which is listed
+
+- match: audit-practitioner-apprenticeship
+  company: Lloyds Banking Group
+  role: Audit Practitioner Apprenticeship
+  why: Level 4 (checked 16 Dec 2026)
+
+- match: housing-property-management-apprenticeship
+  company: Lloyds Banking Group
+  role: Housing & Property Management Apprenticeship
+  why: Level 3 (checked 16 Dec 2026)
+
+- match: digital-product-manager-apprenticeship
+  company: Lloyds Banking Group
+  role: Digital Product Manager Apprenticeship
+  why: Level 4, outside the South West (checked 16 Dec 2026)
+
+- match: professional-apprenticeship-crown-dependencies
+  company: Lloyds Banking Group
+  role: Consumer Financial Services Professional Apprenticeship (Crown Dependencies)
+  why: based in Jersey, Guernsey or the Isle of Man. The Bristol version is listed separately
+
+- match: requisitions/58mCTcDW-RC6vWYYYx6K7w
+  company: Deutsche Bank
+  role: Apprenticeship Programme
+  why: based in Birmingham (checked 16 Dec 2026)
+
+- match: pkf-smith-cooper-job108293712
+  company: PKF Smith Cooper
+  role: Business Services Apprenticeship
+  why: based in Ashbourne, Derbyshire (checked 16 Dec 2026)
+
+- match: part-qualified-chartered-accountant
+  company: Pearson May
+  role: Part Qualified Chartered Accountant
+  why: for people who have already passed some accountancy exams (checked 16 Dec 2026)
+
+- match: apprenticeship-programme/1469/45085584192
+  company: BDO
+  role: 2027 Audit School Leaver Apprenticeship (re-advert, 16 Dec 2026)
+  why: South East offices only. The Bristol intake closed on 6 Dec 2026
+
+- match: civil-service-careers.gov.uk/apprenticeships$
+  company: Civil Service
+  role: Apprenticeships (general information page)
+  why: a general page about Civil Service apprenticeships, not an advert. Their adverts are found separately

@@ -1,0 +1,478 @@
+{
+ "vacancies": [
+  {
+   "vacancyReference": "2000100001",
+   "title": "Chartered Surveyor Degree Apprentice",
+   "employerName": "Example Property LLP",
+   "addresses": [
+    {
+     "addressLine1": "Office",
+     "addressLine4": "Exeter",
+     "postcode": "EX2 7HY",
+     "latitude": 50.72,
+     "longitude": -3.52
+    }
+   ],
+   "course": {
+    "larsCode": 0,
+    "title": "Chartered surveyor (degree)",
+    "level": 6,
+    "route": "Construction and the built environment",
+    "type": "Standard"
+   },
+   "closingDate": "+25",
+   "startDate": "+260",
+   "postedDate": "-3",
+   "description": "Join our rural and commercial surveying team. You will study for a BSc in Real Estate.",
+   "fullDescription": "Geography A level would be an advantage. Minimum 112 UCAS points.",
+   "qualifications": [
+    {
+     "qualificationType": "UCAS points",
+     "subject": "Any",
+     "grade": "112",
+     "weighting": "Essential"
+    },
+    {
+     "qualificationType": "GCSE",
+     "subject": "Maths",
+     "grade": "4",
+     "weighting": "Essential"
+    }
+   ],
+   "isNationalVacancy": false,
+   "wage": {
+    "wageType": "FixedWage",
+    "wageAmount": 24000,
+    "wageUnit": "Annually"
+   },
+   "vacancyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000100001",
+   "apprenticeshipLevel": "Degree",
+   "providerName": "Example University"
+  },
+  {
+   "vacancyReference": "2000100002",
+   "title": "Business Management Degree Apprentice",
+   "employerName": "Example Bank plc",
+   "addresses": [
+    {
+     "addressLine1": "Office",
+     "addressLine4": "Bristol",
+     "postcode": "BS1 6AA",
+     "latitude": 51.45,
+     "longitude": -2.59
+    }
+   ],
+   "course": {
+    "larsCode": 0,
+    "title": "Chartered manager (degree)",
+    "level": 6,
+    "route": "Business and administration",
+    "type": "Standard"
+   },
+   "closingDate": "+14",
+   "startDate": "+260",
+   "postedDate": "-3",
+   "description": "Chartered Manager Degree Apprenticeship with rotations across operations, finance and strategy.",
+   "fullDescription": "Chartered Manager Degree Apprenticeship with rotations across operations, finance and strategy.",
+   "qualifications": [
+    {
+     "qualificationType": "UCAS points",
+     "subject": "Any",
+     "grade": "104",
+     "weighting": "Essential"
+    }
+   ],
+   "isNationalVacancy": false,
+   "wage": {
+    "wageType": "FixedWage",
+    "wageAmount": 24000,
+    "wageUnit": "Annually"
+   },
+   "vacancyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000100002",
+   "apprenticeshipLevel": "Degree",
+   "providerName": "Example University"
+  },
+  {
+   "vacancyReference": "2000100003",
+   "title": "Audit & Assurance Apprentice (ACA)",
+   "employerName": "Example Accountants",
+   "addresses": [
+    {
+     "addressLine1": "Office",
+     "addressLine4": "Plymouth",
+     "postcode": "PL1 3BE",
+     "latitude": 50.37,
+     "longitude": -4.14
+    }
+   ],
+   "course": {
+    "larsCode": 0,
+    "title": "Professional accounting or taxation professional",
+    "level": 7,
+    "route": "Legal, finance and accounting",
+    "type": "Standard"
+   },
+   "closingDate": "+40",
+   "startDate": "+260",
+   "postedDate": "-3",
+   "description": "Train towards the ACA qualification while working with clients across Devon and Cornwall.",
+   "fullDescription": "Train towards the ACA qualification while working with clients across Devon and Cornwall.",
+   "qualifications": [],
+   "isNationalVacancy": false,
+   "wage": {
+    "wageType": "FixedWage",
+    "wageAmount": 24000,
+    "wageUnit": "Annually"
+   },
+   "vacancyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000100003",
+   "apprenticeshipLevel": "Degree",
+   "providerName": "Example University"
+  },
+  {
+   "vacancyReference": "2000100004",
+   "title": "Solicitor Apprentice",
+   "employerName": "Example Law LLP",
+   "addresses": [
+    {
+     "addressLine1": "Office",
+     "addressLine4": "Bristol",
+     "postcode": "BS2 0ZX",
+     "latitude": 51.45,
+     "longitude": -2.58
+    }
+   ],
+   "course": {
+    "larsCode": 0,
+    "title": "Solicitor",
+    "level": 7,
+    "route": "Legal, finance and accounting",
+    "type": "Standard"
+   },
+   "closingDate": "+30",
+   "startDate": "+260",
+   "postedDate": "-3",
+   "description": "Six-year solicitor apprenticeship.",
+   "fullDescription": "You will need 128 UCAS points (ABB at A-Level or equivalent).",
+   "qualifications": [],
+   "isNationalVacancy": false,
+   "wage": {
+    "wageType": "FixedWage",
+    "wageAmount": 24000,
+    "wageUnit": "Annually"
+   },
+   "vacancyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000100004",
+   "apprenticeshipLevel": "Degree",
+   "providerName": "Example University"
+  },
+  {
+   "vacancyReference": "2000100005",
+   "title": "Data Scientist Degree Apprentice",
+   "employerName": "Example Insurer",
+   "addresses": [
+    {
+     "addressLine1": "Office",
+     "addressLine4": "Swindon",
+     "postcode": "SN1 1EP",
+     "latitude": 51.56,
+     "longitude": -1.78
+    }
+   ],
+   "course": {
+    "larsCode": 0,
+    "title": "Data scientist (integrated degree)",
+    "level": 6,
+    "route": "Digital",
+    "type": "Standard"
+   },
+   "closingDate": "+20",
+   "startDate": "+260",
+   "postedDate": "-3",
+   "description": "Build models with our analytics team.",
+   "fullDescription": "Build models with our analytics team.",
+   "qualifications": [
+    {
+     "qualificationType": "A Level",
+     "subject": "Maths",
+     "grade": "B",
+     "weighting": "Essential"
+    },
+    {
+     "qualificationType": "UCAS points",
+     "subject": "Any",
+     "grade": "112",
+     "weighting": "Essential"
+    }
+   ],
+   "isNationalVacancy": false,
+   "wage": {
+    "wageType": "FixedWage",
+    "wageAmount": 24000,
+    "wageUnit": "Annually"
+   },
+   "vacancyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000100005",
+   "apprenticeshipLevel": "Degree",
+   "providerName": "Example University"
+  },
+  {
+   "vacancyReference": "2000100006",
+   "title": "Economist Degree Apprentice",
+   "employerName": "Example Department",
+   "addresses": [
+    {
+     "addressLine1": "Office",
+     "addressLine4": "London",
+     "postcode": "SW1A 2HQ",
+     "latitude": 51.5,
+     "longitude": -0.13
+    }
+   ],
+   "course": {
+    "larsCode": 0,
+    "title": "Professional economist (degree)",
+    "level": 6,
+    "route": "Business and administration",
+    "type": "Standard"
+   },
+   "closingDate": "+15",
+   "startDate": "+260",
+   "postedDate": "-3",
+   "description": "Economics degree apprenticeship.",
+   "fullDescription": "Economics degree apprenticeship.",
+   "qualifications": [
+    {
+     "qualificationType": "UCAS points",
+     "subject": "Any",
+     "grade": "96",
+     "weighting": "Essential"
+    }
+   ],
+   "isNationalVacancy": false,
+   "wage": {
+    "wageType": "FixedWage",
+    "wageAmount": 24000,
+    "wageUnit": "Annually"
+   },
+   "vacancyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000100006",
+   "apprenticeshipLevel": "Degree",
+   "providerName": "Example University"
+  },
+  {
+   "vacancyReference": "2000100007",
+   "title": "Business Administrator Apprentice",
+   "employerName": "Example Ltd",
+   "addresses": [
+    {
+     "addressLine1": "Office",
+     "addressLine4": "Bristol",
+     "postcode": "BS16 1QY",
+     "latitude": 51.5,
+     "longitude": -2.55
+    }
+   ],
+   "course": {
+    "larsCode": 0,
+    "title": "Business administrator",
+    "level": 3,
+    "route": "Business and administration",
+    "type": "Standard"
+   },
+   "closingDate": "+10",
+   "startDate": "+260",
+   "postedDate": "-3",
+   "description": "Level 3 admin role.",
+   "fullDescription": "Level 3 admin role.",
+   "qualifications": [],
+   "isNationalVacancy": false,
+   "wage": {
+    "wageType": "FixedWage",
+    "wageAmount": 24000,
+    "wageUnit": "Annually"
+   },
+   "vacancyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000100007",
+   "apprenticeshipLevel": "Degree",
+   "providerName": "Example University"
+  },
+  {
+   "vacancyReference": "2000100008",
+   "title": "MSc Level 6 Chartered Surveyor Apprentice",
+   "employerName": "Example Agency",
+   "addresses": [
+    {
+     "addressLine1": "Office",
+     "addressLine4": "Exeter",
+     "postcode": "EX1 1QA",
+     "latitude": 50.72,
+     "longitude": -3.53
+    }
+   ],
+   "course": {
+    "larsCode": 0,
+    "title": "Chartered surveyor (degree)",
+    "level": 6,
+    "route": "Construction and the built environment",
+    "type": "Standard"
+   },
+   "closingDate": "+21",
+   "startDate": "+260",
+   "postedDate": "-3",
+   "description": "Postgraduate conversion route.",
+   "fullDescription": "You must hold an honours degree in a non-property related subject at 2:2 or above.",
+   "qualifications": [],
+   "isNationalVacancy": false,
+   "wage": {
+    "wageType": "FixedWage",
+    "wageAmount": 24000,
+    "wageUnit": "Annually"
+   },
+   "vacancyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000100008",
+   "apprenticeshipLevel": "Degree",
+   "providerName": "Example University"
+  },
+  {
+   "vacancyReference": "2000100009",
+   "title": "Registered Nurse Degree Apprentice",
+   "employerName": "Example NHS Trust",
+   "addresses": [
+    {
+     "addressLine1": "Office",
+     "addressLine4": "Taunton",
+     "postcode": "TA1 5DA",
+     "latitude": 51.01,
+     "longitude": -3.12
+    }
+   ],
+   "course": {
+    "larsCode": 0,
+    "title": "Registered nurse (degree)",
+    "level": 6,
+    "route": "Health and science",
+    "type": "Standard"
+   },
+   "closingDate": "+18",
+   "startDate": "+260",
+   "postedDate": "-3",
+   "description": "Nursing degree apprenticeship.",
+   "fullDescription": "Nursing degree apprenticeship.",
+   "qualifications": [],
+   "isNationalVacancy": false,
+   "wage": {
+    "wageType": "FixedWage",
+    "wageAmount": 24000,
+    "wageUnit": "Annually"
+   },
+   "vacancyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000100009",
+   "apprenticeshipLevel": "Degree",
+   "providerName": "Example University"
+  },
+  {
+   "vacancyReference": "2000100010",
+   "title": "Environmental Practitioner Degree Apprentice",
+   "employerName": "Example Agency",
+   "addresses": [],
+   "course": {
+    "larsCode": 0,
+    "title": "Environmental practitioner (degree)",
+    "level": 6,
+    "route": "Agriculture, environmental and animal care",
+    "type": "Standard"
+   },
+   "closingDate": "+35",
+   "startDate": "+260",
+   "postedDate": "-3",
+   "description": "Work on flood risk and water quality.",
+   "fullDescription": "Three A levels at BBC or equivalent (ideally science-based or Geography) plus GCSE Maths and English at grade C/4.",
+   "qualifications": [],
+   "isNationalVacancy": true,
+   "wage": {
+    "wageType": "FixedWage",
+    "wageAmount": 24000,
+    "wageUnit": "Annually"
+   },
+   "vacancyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000100010",
+   "apprenticeshipLevel": "Degree",
+   "providerName": "Example University"
+  },
+  {
+   "vacancyReference": "2000100011",
+   "title": "Town Planning Degree Apprentice",
+   "employerName": "Example Council",
+   "addresses": [
+    {
+     "addressLine1": "Office",
+     "addressLine4": "Truro",
+     "postcode": "TR1 3AY",
+     "latitude": 50.26,
+     "longitude": -5.05
+    }
+   ],
+   "course": {
+    "larsCode": 0,
+    "title": "Chartered town planner (degree)",
+    "level": 7,
+    "route": "Construction and the built environment",
+    "type": "Standard"
+   },
+   "closingDate": "+28",
+   "startDate": "+260",
+   "postedDate": "-3",
+   "description": "Help shape planning across Cornwall.",
+   "fullDescription": "112 UCAS points. Geography would be an advantage.",
+   "qualifications": [],
+   "isNationalVacancy": false,
+   "wage": {
+    "wageType": "FixedWage",
+    "wageAmount": 24000,
+    "wageUnit": "Annually"
+   },
+   "vacancyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000100011",
+   "apprenticeshipLevel": "Degree",
+   "providerName": "Example University"
+  },
+  {
+   "vacancyReference": "2000100012",
+   "title": "Supply Chain Degree Apprentice",
+   "employerName": "Example Aerospace",
+   "addresses": [
+    {
+     "addressLine1": "Office",
+     "addressLine4": "Filton",
+     "postcode": "BS34 7QQ",
+     "latitude": 51.51,
+     "longitude": -2.58
+    }
+   ],
+   "course": {
+    "larsCode": 0,
+    "title": "Supply chain leadership professional (degree)",
+    "level": 6,
+    "route": "Transport and logistics",
+    "type": "Standard"
+   },
+   "closingDate": "-2",
+   "startDate": "+260",
+   "postedDate": "-3",
+   "description": "Closed advert - should be filtered out.",
+   "fullDescription": "Closed advert - should be filtered out.",
+   "qualifications": [
+    {
+     "qualificationType": "UCAS points",
+     "subject": "Any",
+     "grade": "96",
+     "weighting": "Essential"
+    }
+   ],
+   "isNationalVacancy": false,
+   "wage": {
+    "wageType": "FixedWage",
+    "wageAmount": 24000,
+    "wageUnit": "Annually"
+   },
+   "vacancyUrl": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000100012",
+   "apprenticeshipLevel": "Degree",
+   "providerName": "Example University"
+  }
+ ],
+ "total": 12,
+ "totalFiltered": 12,
+ "totalPages": 1
+}

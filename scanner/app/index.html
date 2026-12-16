@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>South West apprenticeships</title>
+<meta name="claude:search" content="A phone app listing higher, degree and master's level apprenticeships (Levels 5-7) in South West England, each with the company, role, closing date, entry grades and a link to the advert. Tabs for adverts, deadlines, schemes opening soon and notification settings; adverts can be saved or marked as applied. Like a job-alert app or vacancy tracker added to an iPhone Home Screen.">
+<meta name="theme-color" content="#0b5d63">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Apprentices">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Caslon+Text:wght@400;700&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header id="top">
+  <div class="bar">
+    <div class="titles">
+      <h1>Apprenticeships</h1>
+      <p id="sub">South West · Levels 5–7</p>
+    </div>
+    <button id="refresh" class="round" type="button" aria-label="Check for new results">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>
+    </button>
+  </div>
+  <div id="figs" class="figs" aria-live="polite"></div>
+  <p id="updated">Loading the latest results…</p>
+</header>
+
+<main>
+  <section id="v-ads" class="view" aria-label="Adverts">
+    <label class="search" for="q">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Search company, role or place" autocomplete="off" enterkeyhint="search">
+    </label>
+    <div id="chips" class="chips" role="group" aria-label="Show"></div>
+    <div id="list" class="list"></div>
+  </section>
+
+  <section id="v-dates" class="view" aria-label="Deadlines" hidden>
+    <h2>Deadlines</h2>
+    <p class="lead">Every open advert by closing date. Employers often close early when they get lots of
+      applications, so aim to apply in the first week.</p>
+    <div id="dates"></div>
+  </section>
+
+  <section id="v-soon" class="view" aria-label="Opening soon" hidden>
+    <h2>Opening soon</h2>
+    <p class="lead">Schemes that opened in the next three months last year. You'll get a notification when a
+      page changes to open.</p>
+    <div id="upcoming" class="list"></div>
+    <h2>Employer pages</h2>
+    <p class="lead">What each South West employer's careers page said at the last scan.</p>
+    <div id="watch" class="list"></div>
+  </section>
+
+  <section id="v-alerts" class="view" aria-label="Alerts" hidden>
+    <h2>Notifications</h2>
+    <div id="push"></div>
+    <h2>How it works</h2>
+    <p class="lead">Your scanner runs on GitHub's free servers: a quick check of Find an Apprenticeship and NHS
+      Jobs every hour, and a full scan of every source about every six hours. It updates this app each time and
+      sends a notification for each new apprenticeship that fits.</p>
+    <div id="scan"></div>
+    <p><a id="report" class="btn ghost" href="report.html" target="_blank" rel="noopener">Open the full report</a></p>
+    <h2>No longer available</h2>
+    <div id="gone" class="list small"></div>
+  </section>
+</main>
+
+<nav id="tabs" aria-label="Sections">
+  <button type="button" data-v="ads" aria-current="page">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg>
+    <span>Adverts</span><b id="newdot" hidden></b>
+  </button>
+  <button type="button" data-v="dates">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+    <span>Deadlines</span>
+  </button>
+  <button type="button" data-v="soon">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>
+    <span>Opening soon</span>
+  </button>
+  <button type="button" data-v="alerts">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 1 1 12 0v5l2 2H4zM10 21h4"/></svg>
+    <span>Alerts</span>
+  </button>
+</nav>
+
+<div id="sheet" class="sheet" hidden>
+  <div class="sheet-in" role="dialog" aria-modal="true" aria-labelledby="d-title">
+    <div class="sheet-bar">
+      <button id="d-close" class="round" type="button" aria-label="Close">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <button id="d-share" class="round" type="button" aria-label="Share">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>
+      </button>
+    </div>
+    <div id="d-body"></div>
+  </div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

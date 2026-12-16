@@ -1,0 +1,17 @@
+{
+  "name": "South West Apprenticeships",
+  "short_name": "Apprentices",
+  "description": "Higher, degree and master's level apprenticeships in South West England, with notifications when new ones appear.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b5d63",
+  "theme_color": "#0b5d63",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

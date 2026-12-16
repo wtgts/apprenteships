@@ -1,0 +1,8 @@
+requests>=2.28
+beautifulsoup4>=4.11
+PyYAML>=6.0
+pywebpush>=2.0      # notifications from the phone app
+# Optional extras:
+#   playwright>=1.40   reads JavaScript-only pages such as the UCAS search
+#                      (then run: python -m playwright install chromium)
+#   plyer>=2.1         nicer desktop pop-ups
