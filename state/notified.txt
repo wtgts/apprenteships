@@ -5,6 +5,7 @@ council
 county
 degree
 devon
+experience
 faa:2000059145
 faa:2000060939
 faa:2000062691
@@ -28,15 +29,18 @@ ltd
 m
 professional
 quantity
+schools
 service
 services
 surveyor
-t:colleague user experience professional degree apprenticeship lloyds banking group
+t:colleague
 t:consumer
 t:corporate
 t:cyber
 t:degree
-t:kane virtual schools apprentice devon county council
+t:kane
 t:national
 t:tax
-t:work experience kpmg
+t:work
+user
+virtual
