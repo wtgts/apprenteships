@@ -1,5 +1,7 @@
+ai
 apprentice
 apprenticeship
+ashbolt
 banking
 council
 county
@@ -37,11 +39,11 @@ t:colleague
 t:consumer
 t:corporate
 t:cyber
-t:data ai apprenticeship lloyds banking group
+t:data
 t:degree
 t:kane
 t:national
-t:nursery apprentice ashbolt
+t:nursery
 t:tax
 t:work
 user
