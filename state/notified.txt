@@ -21,6 +21,7 @@ faa:2000068258
 faa:2000068267
 faa:2000068359
 faa:2000068366
+faqs
 financial
 group
 hackajob
@@ -44,7 +45,7 @@ t:degree
 t:kane
 t:national
 t:nursery
-t:search faqs lloyds banking group
+t:search
 t:tax
 t:work
 user
