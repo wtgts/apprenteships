@@ -37,9 +37,11 @@ t:colleague
 t:consumer
 t:corporate
 t:cyber
+t:data ai apprenticeship lloyds banking group
 t:degree
 t:kane
 t:national
+t:nursery apprentice ashbolt
 t:tax
 t:work
 user
