@@ -1,12 +1,18 @@
 ai
+and
 apprentice
 apprenticeship
+apprenticeships
 ashbolt
+babcock
 banking
+bristol
+communication
 council
 county
 degree
 devon
+engineering
 experience
 faa:2000059145
 faa:2000060939
@@ -42,7 +48,7 @@ t:corporate
 t:cyber
 t:data
 t:degree
-t:electronic and communication engineering degree apprentice apprenticeships bristol babcock
+t:electronic
 t:kane
 t:national
 t:nursery
