@@ -12,6 +12,7 @@ council
 county
 degree
 devon
+devonport
 engineering
 experience
 faa:2000059145
@@ -37,6 +38,7 @@ law
 lloyds
 ltd
 m
+plymouth
 professional
 quantity
 schools
@@ -50,12 +52,13 @@ t:cyber
 t:data
 t:degree
 t:electronic
-t:engineering trades apprenticeship apprenticeships devonport plymouth babcock
+t:engineering
 t:kane
 t:national
 t:nursery
 t:search
 t:tax
 t:work
+trades
 user
 virtual
