@@ -50,6 +50,7 @@ t:cyber
 t:data
 t:degree
 t:electronic
+t:engineering trades apprenticeship apprenticeships devonport plymouth babcock
 t:kane
 t:national
 t:nursery
