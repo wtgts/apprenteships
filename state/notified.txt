@@ -45,6 +45,7 @@ schools
 service
 services
 surveyor
+t:apprentice ecologist level 6 bristol jacobs
 t:colleague
 t:consumer
 t:corporate
@@ -58,6 +59,7 @@ t:national
 t:nursery
 t:search
 t:tax
+t:trainee chartered accountant pearson may
 t:work
 trades
 user
