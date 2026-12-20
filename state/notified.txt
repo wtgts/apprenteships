@@ -35,8 +35,10 @@ faa:2000068366
 faa:2000068924
 faqs
 financial
+grid
 group
 hackajob
+infrastructure
 jacobs
 kpmg
 law
@@ -45,6 +47,7 @@ lloyds
 ltd
 m
 may
+national
 pearson
 plymouth
 professional
@@ -52,6 +55,7 @@ quantity
 schools
 service
 services
+strategic
 surveyor
 t:apprentice
 t:colleague
@@ -63,7 +67,7 @@ t:degree
 t:electronic
 t:engineering
 t:kane
-t:land surveyor degree apprentice strategic infrastructure bristol national grid
+t:land
 t:national
 t:nursery
 t:search
