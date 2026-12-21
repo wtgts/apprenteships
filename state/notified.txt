@@ -1,5 +1,6 @@
 6
 accountant
+administration
 ai
 and
 apprentice
@@ -11,6 +12,7 @@ banking
 bristol
 chartered
 communication
+cornwall
 council
 county
 degree
@@ -40,6 +42,7 @@ financial
 grid
 group
 hackajob
+hospitals
 infrastructure
 jacobs
 kpmg
@@ -54,13 +57,14 @@ pearson
 plymouth
 professional
 quantity
+royal
 schools
 service
 services
 strategic
 surveyor
 t:apprentice
-t:business administration apprentice royal cornwall hospitals trust
+t:business
 t:colleague
 t:consumer
 t:corporate
@@ -74,10 +78,11 @@ t:land
 t:national
 t:nursery
 t:search
-t:slinger apprenticeship apprenticeships devonport plymouth babcock
+t:slinger
 t:tax
 t:trainee
 t:work
 trades
+trust
 user
 virtual
