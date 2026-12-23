@@ -22,6 +22,7 @@ devon
 devonport
 ecologist
 edf
+engineer
 engineering
 experience
 faa:2000059145
@@ -47,6 +48,7 @@ group
 hackajob
 hinkley
 hospitals
+industrial
 infrastructure
 jacobs
 kpmg
@@ -55,12 +57,14 @@ level
 lloyds
 ltd
 m
+manufacturing
 may
 national
 pearson
 plymouth
 point
 post
+process
 professional
 quantity
 royal
@@ -69,7 +73,7 @@ service
 services
 strategic
 surveyor
-t:2027 industrial process engineering apprentice level 6 manufacturing engineer thales group
+t:2027
 t:apprentice
 t:business
 t:colleague
@@ -90,6 +94,7 @@ t:slinger
 t:tax
 t:trainee
 t:work
+thales
 to
 trades
 trust
