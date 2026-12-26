@@ -74,6 +74,7 @@ services
 strategic
 surveyor
 t:2027
+t:2027 apprentice digital data and decision intelligence belfast pa consulting group holdings limited
 t:apprentice
 t:business
 t:colleague
