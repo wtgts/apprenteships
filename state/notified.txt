@@ -1,27 +1,41 @@
 6
 a
+aat
+aca
+academy
 accountant
 administration
+aerospace
 ai
+airbus
+analytics
 and
 apprentice
 apprenticeship
 apprenticeships
 ashbolt
+assistant
+att
 babcock
 banking
 belfast
 bristol
+business
 c
+chain
 chartered
+client
 communication
 consulting
 cornwall
 council
 county
+crawley
+cta
 data
 decision
 degree
+design
 devon
 devonport
 digital
@@ -48,6 +62,9 @@ faa:2000069321
 faa:2000069329
 faqs
 financial
+geospatial
+gis
+graduate
 grid
 group
 hackajob
@@ -57,7 +74,9 @@ hospitals
 industrial
 infrastructure
 intelligence
+into
 jacobs
+junior
 kpmg
 law
 level
@@ -65,32 +84,40 @@ limited
 lloyds
 ltd
 m
+management
+manager
+manufacture
 manufacturing
 may
 national
+operations
 pa
 pearson
+planning
 plymouth
 point
 post
 process
 professional
+programme
+project
 quantity
 royal
 schools
+science
+sellafield
 service
 services
+solicitor
 strategic
+surveying
 surveyor
 t:2027
-t:2027 digital engineering gis apprentice
-t:2027 geospatial engineering apprentice level 6
-t:accounts and business services apprentice aat aca
-t:ai and data science graduate apprenticeship data analytics
+t:accounts
+t:ai
 t:apprentice
-t:audit junior aat aca degree apprenticeship crawley
-t:audit junior apprenticeship
-t:building surveying assistant apprenticeship
+t:audit
+t:building
 t:business
 t:colleague
 t:consumer
@@ -98,33 +125,31 @@ t:corporate
 t:cyber
 t:data
 t:degree
-t:degree apprentice project manager sellafield
 t:electronic
 t:engineering
-t:engineering design and manufacture graduate apprenticeship project management
-t:graduate apprentice aerospace business management airbus
-t:graham academy trainee quantity surveyor apprentice
+t:graduate
+t:graham
 t:kane
 t:land
-t:launch into law solicitor apprenticeship
-t:level 6 project management apprentice
-t:level 6 quantity surveying apprentice
+t:launch
+t:level
 t:link
 t:national
 t:nursery
-t:private client tax apprentice att cta
+t:private
 t:search
 t:slinger
-t:solicitor apprenticeship programme
-t:supply chain business degree apprenticeship
-t:supply chain operations degree apprenticeship
+t:solicitor
+t:supply
 t:tax
 t:trainee
-t:transport planning degree apprentice
+t:transport
 t:work
+tax
 thales
 to
 trades
+trainee
 trust
 user
 virtual
